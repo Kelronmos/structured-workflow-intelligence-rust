@@ -1,11 +1,20 @@
-# SWI FULL GITHUB MONOREPO
+# Structured Workflow Intelligence - Rust Core (SWI V1.01)
 
-This is a real production-oriented scaffold for a local runnable SWI stack with:
-* Rust services
-* Docker Compose cluster
-* OPA + SPIFFE placeholders
-* HotStuff service skeleton
-* Merkle audit runtime
-* Chaos simulator
-* Attack dashboard UI
-* zk verifier service wiring
+**Research Prototype** – Deterministic Rust Governance Engine for knowledge objects, drift monitoring, and policy simulation.
+
+> ⚠️ **This is a research and educational prototype only.**  
+> It is **NOT** production-ready, cryptographically verified, or suitable for high-stakes use. Many components are simulated. Follow [GOVERNANCE_RULES.md](GOVERNANCE_RULES.md) strictly. Do not represent as secure infrastructure.
+
+## Core Purpose
+Demonstrates Rust-based governance of knowledge artifacts using:
+- Rust Factor / Patina tracking
+- Interactive dashboard with D3 trajectories
+- Deterministic state transitions
+- Drift detection (Firefly-style contexts)
+
+## Quick Start
+
+1. **Clone the repo**
+   ```bash
+   git clone https://github.com/Kelronmos/structured-workflow-intelligence-rust.git
+   cd structured-workflow-intelligence-rust
