@@ -1,0 +1,47 @@
+version: '3.9'
+
+services:
+
+  kernel:
+    build: ./apps/kernel
+    ports:
+      - "7000:7000"
+    depends_on:
+      - consensus
+      - audit
+
+  consensus:
+    build: ./services/consensus
+    ports:
+      - "7100:7100"
+
+  audit:
+    build: ./services/audit
+    ports:
+      - "7200:7200"
+
+  verifier:
+    build: ./apps/verifier
+    ports:
+      - "7300:7300"
+
+  simulator:
+    build: ./apps/simulator
+    ports:
+      - "7400:7400"
+
+  dashboard:
+    build: ./dashboard
+    ports:
+      - "3000:3000"
+
+  opa:
+    image: openpolicyagent/opa
+    command:
+      - "run"
+      - "--server"
+      - "/policy/policy.rego"
+    volumes:
+      - ./services/policy:/policy
+    ports:
+      - "8181:8181"

@@ -1,2 +1,11 @@
-# structured-workflow-intelligence-rust
-Research prototype for SWI Rust Governance Engine – Knowledge objects, drift monitoring, and deterministic policy simulation (V1.01)
+# SWI FULL GITHUB MONOREPO
+
+This is a real production-oriented scaffold for a local runnable SWI stack with:
+* Rust services
+* Docker Compose cluster
+* OPA + SPIFFE placeholders
+* HotStuff service skeleton
+* Merkle audit runtime
+* Chaos simulator
+* Attack dashboard UI
+* zk verifier service wiring
