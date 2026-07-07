@@ -1,11 +1,23 @@
-[workspace]
-members = [
-    "pbft-core",
-    "snark-verifier"
-]
+[package]
+name = "swi-rust-governance"
+version = "0.1.0"
+edition = "2021"
+description = "SWI Rust Governance Engine - Knowledge objects, drift monitoring, and deterministic policy simulation"
+authors = ["Kelronmos"]
+license = "Apache-2.0"
+repository = "https://github.com/Kelronmos/structured-workflow-intelligence-rust"
 
-[workspace.dependencies]
-serde = { version = "1", features = ["derive"] }
-serde_json = "1"
-sha2 = "0.10"
-hex = "0.4"
+[dependencies]
+tokio = { version = "1.40", features = ["full"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+thiserror = "1.0"
+tracing = "0.1"
+tracing-subscriber = "0.3"
+
+[dev-dependencies]
+tokio-test = "0.4"
+
+[profile.release]
+opt-level = 3
+lto = true

@@ -1,20 +1,54 @@
-# Structured Workflow Intelligence - Rust Core (SWI V1.01)
+# SWI Rust Governance Engine (V1.01)
 
-**Research Prototype** – Deterministic Rust Governance Engine for knowledge objects, drift monitoring, and policy simulation.
+Research prototype implementing Structured Workflow Intelligence (SWI) governance capabilities in Rust.
 
-> ⚠️ **This is a research and educational prototype only.**  
-> It is **NOT** production-ready, cryptographically verified, or suitable for high-stakes use. Many components are simulated. Follow [GOVERNANCE_RULES.md](GOVERNANCE_RULES.md) strictly. Do not represent as secure infrastructure.
+## Features
 
-## Core Purpose
-Demonstrates Rust-based governance of knowledge artifacts using:
-- Rust Factor / Patina tracking
-- Interactive dashboard with D3 trajectories
-- Deterministic state transitions
-- Drift detection (Firefly-style contexts)
+- **Knowledge Objects**: Type-safe representation of governance artifacts
+- **Drift Monitoring**: Real-time detection of policy drift and inconsistencies
+- **Deterministic Policy Simulation**: Safe, reproducible policy execution simulation
+- **High Performance**: Optimized Rust implementation with zero-cost abstractions
 
 ## Quick Start
 
-1. **Clone the repo**
-   ```bash
-   git clone https://github.com/Kelronmos/structured-workflow-intelligence-rust.git
-   cd structured-workflow-intelligence-rust
+### Prerequisites
+- Rust 1.70+
+- Cargo
+
+### Build
+```bash
+cargo build --release
+```
+
+### Test
+```bash
+cargo test
+```
+
+### Documentation
+```bash
+cargo doc --open
+```
+
+## Project Structure
+
+```
+src/
+├── lib.rs          # Library root and public API
+├── knowledge.rs    # Knowledge object definitions
+├── monitoring.rs   # Drift monitoring implementation
+└── policy.rs       # Policy simulation engine
+```
+
+## Development
+
+See [CONTRIBUTING.md](../CONTRIBUTING.md) for development guidelines.
+
+## License
+
+Apache License 2.0 - See LICENSE file
+
+## Related Projects
+
+- [Structured-Workflow-Intelligence](https://github.com/Kelronmos/Structured-Workflow-Intelligence) - Main SWI platform (Python)
+- [SWI_V103_API_Foundation](https://github.com/Kelronmos/SWI_V103_API_Foundation) - API layer
